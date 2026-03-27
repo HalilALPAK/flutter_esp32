@@ -1,0 +1,17 @@
+Analyzing flutter_esp32...                                      
+
+   info - Use 'const' with the constructor to improve performance - boiler_monitor_app\lib\screens\history_screen.dart:50:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - boiler_monitor_app\lib\screens\history_screen.dart:51:27 - prefer_const_constructors
+  error - The getter 'statusMessage' isn't defined for the type 'BleService' - boiler_monitor_app\lib\screens\scan_screen.dart:125:31 - undefined_getter
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - boiler_monitor_app\lib\services\ble_service.dart:2:8 - unnecessary_import
+   info - The constant name 'SERVICE_UUID' isn't a lowerCamelCase identifier - boiler_monitor_app\lib\services\ble_service.dart:9:23 - constant_identifier_names
+   info - The constant name 'SENSOR_CHAR_UUID' isn't a lowerCamelCase identifier - boiler_monitor_app\lib\services\ble_service.dart:10:23 - constant_identifier_names
+   info - The constant name 'COMMAND_UUID' isn't a lowerCamelCase identifier - boiler_monitor_app\lib\services\ble_service.dart:11:23 - constant_identifier_names
+   info - The imported package 'boiler_monitor_app' isn't a dependency of the importing package - boiler_monitor_app\test\widget_test.dart:11:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:boiler_monitor_app/main.dart' - boiler_monitor_app\test\widget_test.dart:11:8 - uri_does_not_exist
+  error - The name 'MyApp' isn't a class - boiler_monitor_app\test\widget_test.dart:16:35 - creation_with_non_type
+   info - The constant name 'SERVICE_UUID' isn't a lowerCamelCase identifier - lib\main.dart:38:23 - constant_identifier_names
+   info - The constant name 'SENSOR_CHAR_UUID' isn't a lowerCamelCase identifier - lib\main.dart:39:23 - constant_identifier_names
+  error - The named parameter 'license' is required, but there's no corresponding argument - lib\main.dart:129:29 - missing_required_argument
+
+13 issues found. (ran in 3.3s)
